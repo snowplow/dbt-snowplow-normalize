@@ -21,6 +21,9 @@ env:
   # Set profiles.yml directory
   DBT_PROFILES_DIR: ./ci
 
+  # Spark cleanup removes tables in every schema with this prefix.
+  SPARK_SCHEMA: gh_sp_normalize_dbt_1
+
   # Redshift Connection
   # REDSHIFT_TEST_HOST: ${{ secrets.REDSHIFT_TEST_HOST }}
   # REDSHIFT_TEST_USER: ${{ secrets.REDSHIFT_TEST_USER }}
