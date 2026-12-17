@@ -5,8 +5,14 @@ on:
       - main
       - 'release/**'
 
+permissions:
+  contents: read
+
 jobs:
   build:
+    permissions:
+      contents: read
+      pull-requests: write
     name: Run Python Tests
     runs-on: ubuntu-22.04
     strategy:
