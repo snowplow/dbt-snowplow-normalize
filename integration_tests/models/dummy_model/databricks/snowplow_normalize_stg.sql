@@ -5,7 +5,7 @@ and you may not use this file except in compliance with the Snowplow Personal an
 You may obtain a copy of the Snowplow Personal and Academic License Version 1.0 at https://docs.snowplow.io/personal-and-academic-license-1.0/
 #}
 
--- we don't actually use this data at all, we just need the model so the graph can build
 select
-  *
+  *,
+  collector_tstamp as etl_tstamp
 from {{ ref('snowplow_norm_dummy_events') }}
