@@ -22,6 +22,7 @@ The latest version of the snowplow-normalize package supports BigQuery, Databric
 ### Requirements
 
 - A dataset of Snowplow events must be available in the database.
+- dbt Core 1.10.6+ or dbt v2 (Fusion) on Snowflake, BigQuery, and Databricks Unity Catalog (Spark and Databricks legacy Hive Metastore deployments should continue using dbt Core 1.x).
 
 ### Installation
 
